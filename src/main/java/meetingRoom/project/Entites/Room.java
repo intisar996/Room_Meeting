@@ -33,5 +33,15 @@ public class Room {
         @Column(name = "hasVideoConference", nullable = true)
         private boolean hasVideoConference;
 
+
+        public Room(String name, int capacity, int floor,
+                    boolean hasProjector, boolean hasVideoConference) {
+                this.name = name;
+                this.capacity = capacity;
+                this.floor = floor;
+                this.hasProjector = hasProjector;
+                this.hasVideoConference = hasVideoConference;
+        }
+
     }
 
