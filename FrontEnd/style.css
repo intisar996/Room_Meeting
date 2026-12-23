@@ -1,0 +1,15 @@
+:root { --ink:#123b3a; --paper:#eef3f1; --line:#cfdcd8; --busy:#f2b134; }
+body { background:var(--paper); color:var(--ink); font-family:'IBM Plex Sans',sans-serif; }
+.top { background:var(--ink); color:#fff; }
+.panel { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1.25rem; }
+.btn-main { --bs-btn-bg:var(--ink); --bs-btn-color:#fff; --bs-btn-hover-bg:#1d5c59; --bs-btn-hover-color:#fff; --bs-btn-active-bg:#0b2625; --bs-btn-active-color:#fff; --bs-btn-disabled-bg:#6b8584; --bs-btn-disabled-color:#fff; }
+
+.timeline { min-width:720px; }
+.line { display:flex; gap:12px; align-items:center; margin-top:8px; }
+.room { width:170px; flex:none; font-size:.85rem; }
+.room strong { display:block; font-size:1rem; }
+/* 10 working hours = 10 columns */
+.track { direction:ltr; position:relative; flex:1; height:52px; background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 10%) var(--paper); }
+.hours { display:flex; direction:ltr; flex:1; font-size:.75rem; }
+.hours span { width:10%; }
+.block { position:absolute; top:4px; bottom:4px; background:var(--busy); border-radius:5px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:.8rem; line-height:44px; padding-inline:6px; }
