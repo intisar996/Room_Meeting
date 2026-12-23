@@ -5,6 +5,7 @@ import meetingRoom.project.DTO.response.BookingResponse;
 import meetingRoom.project.Entites.Room;
 
 import java.time.LocalDate;
+import java.util.List;
 import java.util.Optional;
 
 public interface BookingServiceInterface {
@@ -20,6 +21,8 @@ public interface BookingServiceInterface {
 
     double  CalTimeUsingRoom(Room room, LocalDate date);
     void cancelBooking(Long bookingId);
+
+    List<BookingResponse> getBookingsByDate(LocalDate date);
 
 
 }

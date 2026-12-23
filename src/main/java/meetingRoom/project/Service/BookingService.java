@@ -49,7 +49,9 @@ public class BookingService implements BookingServiceInterface {
         booking.setHasVideo(bookingRequest.isHasVideo());
         booking.setRoom(room);
 
-        return null;
+        Booking savedBooking = bookingRepository.save(booking);
+
+        return BookingResponse.convertToDTO(savedBooking);
     }
 
     @Override
@@ -142,5 +144,13 @@ public class BookingService implements BookingServiceInterface {
         } else {
             throw new IllegalArgumentException("Booking not found");
         }
+    }
+
+    @Override
+    public List<BookingResponse> getBookingsByDate(LocalDate date) {
+
+        List<Booking> bookings = bookingRepository.findByDate(date);
+
+        return BookingResponse.convertToDTO(bookings);
     }
 }
