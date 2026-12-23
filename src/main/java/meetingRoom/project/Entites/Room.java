@@ -1,16 +1,10 @@
 package meetingRoom.project.Entites;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import jakarta.persistence.*;;
-
-
 
 @Entity
 @Setter
@@ -32,12 +26,11 @@ public class Room {
         @Column(name = "floor", nullable = false)
         private int floor;
 
-        @Column(name = "hasProjector", nullable = true)
+        @Column(name = "hasProjector")
         private boolean hasProjector;
 
-        @Column(name = "hasVideoConference", nullable = true)
+        @Column(name = "hasVideoConference")
         private boolean hasVideoConference;
-
 
         public Room(String name, int capacity, int floor,
                     boolean hasProjector, boolean hasVideoConference) {
@@ -47,6 +40,4 @@ public class Room {
                 this.hasProjector = hasProjector;
                 this.hasVideoConference = hasVideoConference;
         }
-
-    }
-
+}
