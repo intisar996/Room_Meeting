@@ -1,6 +1,8 @@
 package meetingRoom.project.Entites;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 import org.springframework.format.annotation.DateTimeFormat;
 
 import java.time.LocalDate;
@@ -9,6 +11,8 @@ import java.time.LocalTime;
 
 
 @Entity
+@Setter
+@Getter
 public class Booking {
 
     @Id
